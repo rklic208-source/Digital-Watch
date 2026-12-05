@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: #000000;
+
+    height: 100vh;
+    width: 100vw;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+}
+
+.clock-container {
+
+    text-align: center;
+
+    width: 100%;
+
+}
+
+#clock {
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: clamp(65px, 14vw, 180px);
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    letter-spacing: 8px;
+
+    text-shadow: 0 0 2px white;
+
+}
+
+#date {
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: clamp(14px, 2vw, 25px);
+
+    font-weight: 400;
+
+    color: white;
+
+    letter-spacing: 5px;
+
+    margin-top: 20px;
+
+}
